@@ -1,0 +1,93 @@
+Sender: Google Kalender <calendar-notification@google.com>
+Message-ID: <0000000000008c6d7005be1c767c@google.com>
+Date: Mon, 22 Mar 2021 09:12:20 +0000
+Subject: Meet invite (HTML)
+From: example@gmail.com
+To: homer@example.com
+Content-Type: multipart/mixed; boundary="0000000000008c6d6205be1c767e"
+Return-Path: example@gmail.com
+MIME-Version: 1.0
+
+--0000000000008c6d6205be1c767e
+Content-Type: multipart/alternative; boundary="0000000000008c6d6005be1c767c"
+
+--0000000000008c6d6005be1c767c
+Content-Type: text/plain; charset="UTF-8"; format=flowed; delsp=yes
+Content-Transfer-Encoding: base64
+
+R29vZ2xlIENhbGVuZGFyIGludml0YXRpb246IE1lZWVlZXQgbWUgSFRNTA0K
+--0000000000008c6d6005be1c767c
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<p>Google Calendar invitation: Meeeeet me HTML</p>
+--0000000000008c6d6005be1c767c
+Content-Type: text/calendar; charset="UTF-8"; method=REQUEST
+Content-Transfer-Encoding: quoted-printable
+
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+DTSTART:20210322T093000Z
+DTEND:20210322T103000Z
+DTSTAMP:20210322T091220Z
+ORGANIZER;CN=3Dexample@gmail.com:mailto:example@gmail.com
+UID:65m17hsdolmotv3kvmrtg40ont@google.com
+ATTENDEE;CUTYPE=3DINDIVIDUAL;ROLE=3DREQ-PARTICIPANT;PARTSTAT=3DACCEPTED;RSV=
+P=3DTRUE
+ ;CN=3Dexample@gmail.com;X-NUM-GUESTS=3D0:mailto:example@gmail.com
+ATTENDEE;CUTYPE=3DINDIVIDUAL;ROLE=3DREQ-PARTICIPANT;PARTSTAT=3DNEEDS-ACTION=
+;RSVP=3D
+ TRUE;CN=3Dhomer@example.com;X-NUM-GUESTS=3D0:mailto:homer@example.com
+X-MICROSOFT-CDO-OWNERAPPTID:-410050292
+CREATED:20210322T091220Z
+DESCRIPTION:This is a test. <b>Bold</b>. <i>Italic</i>.&nbsp\;<br><br>Will=
+=20
+ discuss address for email &lt\;foo@example.com&gt\; and http://example.com=
+?
+ foo=3Dbar.\n\n-::~:~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:=
+~:~
+ :~:~:~:~:~:~:~:~::~:~::-\n=C3=84ndra inte det h=C3=A4r avsnittet i beskriv=
+ningen.\n\n
+ Den h=C3=A4r h=C3=A4ndelsen har ett videosamtal.
+LAST-MODIFIED:20210322T091220Z
+LOCATION:
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Meeeeet me HTML
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
+
+--0000000000008c6d6005be1c767c--
+
+--0000000000008c6d6205be1c767e
+Content-Type: application/ics; name="invite.ics"
+Content-Disposition: attachment; filename="invite.ics"
+Content-Transfer-Encoding: base64
+
+QkVHSU46VkNBTEVOREFSDQpQUk9ESUQ6LS8vR29vZ2xlIEluYy8vR29vZ2xlIENhbGVuZGFyIDcw
+LjkwNTQvL0VODQpWRVJTSU9OOjIuMA0KQ0FMU0NBTEU6R1JFR09SSUFODQpNRVRIT0Q6UkVRVUVT
+VA0KQkVHSU46VkVWRU5UDQpEVFNUQVJUOjIwMjEwMzIyVDA5MzAwMFoNCkRURU5EOjIwMjEwMzIy
+VDEwMzAwMFoNCkRUU1RBTVA6MjAyMTAzMjJUMDkxMjIwWg0KT1JHQU5JWkVSO0NOPWV4YW1wbGVA
+Z21haWwuY29tOm1haWx0bzpleGFtcGxlQGdtYWlsLmNvbQ0KVUlEOjY1bTE3aHNkb2xtb3R2M2t2
+bXJ0ZzQwb250QGdvb2dsZS5jb20NCkFUVEVOREVFO0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVR
+LVBBUlRJQ0lQQU5UO1BBUlRTVEFUPUFDQ0VQVEVEO1JTVlA9VFJVRQ0KIDtDTj1leGFtcGxlQGdt
+YWlsLmNvbTtYLU5VTS1HVUVTVFM9MDptYWlsdG86ZXhhbXBsZUBnbWFpbC5jb20NCkFUVEVOREVF
+O0NVVFlQRT1JTkRJVklEVUFMO1JPTEU9UkVRLVBBUlRJQ0lQQU5UO1BBUlRTVEFUPU5FRURTLUFD
+VElPTjtSU1ZQPQ0KIFRSVUU7Q049aG9tZXJAZXhhbXBsZS5jb207WC1OVU0tR1VFU1RTPTA6bWFp
+bHRvOmhvbWVyQGV4YW1wbGUuY29tDQpYLU1JQ1JPU09GVC1DRE8tT1dORVJBUFBUSUQ6LTQxMDA1
+MDI5Mg0KQ1JFQVRFRDoyMDIxMDMyMlQwOTEyMjBaDQpERVNDUklQVElPTjpUaGlzIGlzIGEgdGVz
+dC4gPGI+Qm9sZDwvYj4uIDxpPkl0YWxpYzwvaT4uJm5ic3BcOzxicj48YnI+V2lsbCANCiBkaXNj
+dXNzIGFkZHJlc3MgZm9yIGVtYWlsICZsdFw7Zm9vQGV4YW1wbGUuY29tJmd0XDsgYW5kIGh0dHA6
+Ly9leGFtcGxlLmNvbT8NCiBmb289YmFyLlxuXG4tOjp+On46On46fjp+On46fjp+On46fjp+On46
+fjp+On46fjp+On46fjp+On46fjp+On46fjp+On46fjp+On4NCiA6fjp+On46fjp+On46fjp+Ojp+
+On46Oi1cbsOEbmRyYSBpbnRlIGRldCBow6RyIGF2c25pdHRldCBpIGJlc2tyaXZuaW5nZW4uXG5c
+bg0KIERlbiBow6RyIGjDpG5kZWxzZW4gaGFyIGV0dCB2aWRlb3NhbXRhbC4NCkxBU1QtTU9ESUZJ
+RUQ6MjAyMTAzMjJUMDkxMjIwWg0KTE9DQVRJT046DQpTRVFVRU5DRTowDQpTVEFUVVM6Q09ORklS
+TUVEDQpTVU1NQVJZOk1lZWVlZXQgbWUgSFRNTA0KVFJBTlNQOk9QQVFVRQ0KRU5EOlZFVkVOVA0K
+RU5EOlZDQUxFTkRBUg0K
+--0000000000008c6d6205be1c767e--
