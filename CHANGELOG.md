@@ -1,4 +1,4 @@
-## Unreleased
+## 0.3.0
 * Preserve UTF-8 characters when folding outgoing calendar parts and `.ics` attachments.
 * Add iMIP interoperability tests for Google Calendar, Outlook/Exchange, and RFC 6047.
 

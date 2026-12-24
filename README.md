@@ -6,7 +6,7 @@ Add this dependencies your pubspec.yaml file:
 
 ```
 dependencies:
-  enough_mail_icalendar: ^0.2.1
+  enough_mail_icalendar: ^0.3.0
   enough_mail: any
   enough_icalendar: any
 ```
@@ -101,9 +101,6 @@ Please file feature requests and bugs at the [issue tracker][tracker].
 * Use [enough_icalendar](https://pub.dev/packages/enough_icalendar) for managing iCalendar objects
 * Use [enough_mail](https://pub.dev/packages/enough_mail) for email management via IMAP, POP3 and SMTP
 
-
-## Null-Safety
-`enough_mail_icalendar` is null-safe.
 
 ## License
 `enough_mail_icalendar` is licensed under the commercial friendly [Mozilla Public License 2.0](LICENSE)
