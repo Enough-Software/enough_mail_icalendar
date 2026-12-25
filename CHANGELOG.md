@@ -1,3 +1,7 @@
+## 0.3.1
+* Fixed reading calendar participant statuses from IMAP message flags, including when a server changes the flag’s casing. Thanks to [Saiyam Verma](https://github.com/Vermasaiyam) for the fix!
+* Removed Flutter dependency
+
 ## 0.3.0
 * Preserve UTF-8 characters when folding outgoing calendar parts and `.ics` attachments.
 * Add iMIP interoperability tests for Google Calendar, Outlook/Exchange, and RFC 6047.

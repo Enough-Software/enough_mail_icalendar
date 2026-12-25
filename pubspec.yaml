@@ -1,7 +1,7 @@
 name: enough_mail_icalendar
 description: iCalendar support for email / mime. Compatible with iCalendar
   Message-Based Interoperability Protocol (iMIP) RFC 6047.
-version: 0.3.0
+version: 0.3.1
 homepage: https://github.com/Enough-Software/enough_mail_icalendar
 topics: 
  - rfc6047
@@ -15,8 +15,8 @@ environment:
 
 dependencies:
   collection: ^1.17.0
-  enough_icalendar: ^0.19.0
-  enough_mail: ^3.0.3
+  enough_icalendar: ^0.20.0
+  enough_mail: ^3.0.4
 
 # dependency_overrides:
   # enough_mail:
