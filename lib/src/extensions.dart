@@ -90,13 +90,14 @@ extension ExtensionMimeMessage on MimeMessage {
     final flag =
         flags?.firstWhereOrNull((flag) => flag.startsWith(_icalFlagHeader));
     if (flag != null) {
-      try {
-        return ParticipantStatusParameter.parse(
-            flag.substring(_icalFlagHeader.length));
-      } catch (e) {
-        print('Warning: unknown iCal ParticipationStatus flag found: [$flag]');
-      }
+      // The flag holds the enum name, not the iCalendar `PARTSTAT` text.
+      // IMAP keywords are case-insensitive.
+      final name = flag.substring(_icalFlagHeader.length).toLowerCase();
+
+      return ParticipantStatus.values
+          .firstWhereOrNull((status) => status.name.toLowerCase() == name);
     }
+
     return null;
   }
 }
