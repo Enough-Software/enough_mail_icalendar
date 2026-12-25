@@ -99,4 +99,16 @@ END:VCALENDAR''';
     expect(decodedReply.uid, invite.uid);
     expect(decodedReply.method, Method.reply);
   });
+
+  test('reads the participant status back from the message flag', () {
+    for (final status in ParticipantStatus.values) {
+      final message = MimeMessage()..flags = [status.flag];
+      expect(message.calendarParticipantStatus, status);
+    }
+    final lowerCased = MimeMessage()..flags = [r'$icalneedsaction'];
+    expect(
+      lowerCased.calendarParticipantStatus,
+      ParticipantStatus.needsAction,
+    );
+  });
 }
