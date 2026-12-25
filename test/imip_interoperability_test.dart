@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:enough_icalendar/enough_icalendar.dart';
 import 'package:enough_mail/enough_mail.dart';
 import 'package:enough_mail_icalendar/enough_mail_icalendar.dart';
-import 'package:flutter_test/flutter_test.dart';
+import 'package:test/test.dart';
 
 void main() {
   test('reads a nested Google Calendar request with a duplicate ICS file', () {

@@ -12,7 +12,6 @@ topics:
  
 environment:
   sdk: ">=3.14.0 <4.0.0"
-  flutter: ">=3.50.0"
 
 dependencies:
   collection: ^1.17.0
@@ -30,6 +29,5 @@ dependencies:
     # path: ../enough_icalendar
 
 dev_dependencies:
-  flutter_test:
-    sdk: flutter
   lints: ^6.0.0
+  test: ^1.31.1
